@@ -1,0 +1,19 @@
+{
+  "name": "ai-naming-platform",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 起名平台：Node.js + Vercel Serverless + Supabase，modelConfigMap 多模型配置 + SSE 流式输出",
+  "scripts": {
+    "check": "node --check api/name.js && node --check api/history.js && node --check lib/modelConfig.js && node --check lib/supabase.js",
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 起名平台 · 多模型版</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>AI 起名平台</h1>
+    <p class="tip">阶段2：modelConfigMap 统一配置豆包、DeepSeek、通义千问、Kimi；前端切换模型，后端共用一套流式调用代码。</p>
+
+    <section class="card">
+      <div class="form-row">
+        <label for="modelSelect">选择模型</label>
+        <select id="modelSelect">
+          <option value="doubao" selected>豆包（火山方舟）</option>
+          <option value="deepseek">DeepSeek</option>
+          <option value="qwen">通义千问 DashScope</option>
+          <option value="kimi">Kimi 月之暗面</option>
+        </select>
+      </div>
+
+      <label for="requirement">输入起名需求</label>
+      <textarea id="requirement" placeholder="例如：男孩、国风、简约、希望性格沉稳有书卷气"></textarea>
+
+      <button id="generateBtn">生成名字</button>
+      <p class="status" id="status"></p>
+      <div class="result" id="result">起名结果会在这里逐字显示。</div>
+    </section>
+
+    <section class="card history-card">
+      <h2>最近 20 条起名历史</h2>
+      <div id="historyList" class="history-list">暂无历史记录。</div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
